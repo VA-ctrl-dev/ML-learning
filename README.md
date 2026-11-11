@@ -32,10 +32,32 @@ When we move to tasks like image classification and text generation, the normal 
 1. RNNs
 2. FFNs
 3. CNNs
-4. Transformers(GPT)
+4. Transformers(LLMs)
 
 ### FFN
 It is a type of neural network in which information flows in only one direction--from input layer to middle layers to output layer. 
 
 ### RNN
-It is a type of neural network which is characterized by its directed cycles in connection topology.
+It is a type of neural network in which the output depends upon both the input and the hidden state to compute the next hidden state. 
+
+### CNN
+It is a type of neural network which uses convolution to find patterns in image/video data. 
+
+### Transformers
+It is a widely used to process text data and to make GPT models like gemini, gpt-2, claude, etc. 
+It uses a completely different architecture to do tasks. 
+
+The architecture is given 👇:
+       Token embeddings
+               |
+      Position embeddings
+               |
+         Head Attention
+               |
+          MLP layers
+               |
+          normalization
+               |
+            softmax
+
+To explore this architecture in detail, visit page: https://arxiv.org/pdf/1706.03762
