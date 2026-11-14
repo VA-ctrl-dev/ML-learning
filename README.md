@@ -91,7 +91,7 @@ pip install requirements.txt
 This is architecture of the repository: 
 
 ```text
-Code/
+ML-learning/
 |——— README.md
 |——— requirements.txt
 |——— Scikit-Learn/
