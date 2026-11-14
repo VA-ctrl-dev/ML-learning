@@ -21,7 +21,7 @@ Machine learning is a branch of AI that is used  to make ai models that learn fr
 Supervised Learning is a type of machine learning in which the model is trained on a data with the output given with input and model uses mathematical algorithms to find patterns in inputs and their respective outputs.
 
 ### Unsupervised Learning 
-Unsupervised Learning is a type of machine learning in which the model is trained on a data with inputs without labels and the group or compress the unlabelled data. 
+Unsupervised Learning is a type of machine learning in which the model is trained on a data with inputs without labels and the model group or compress the unlabelled data. 
 
 ### Reinforcement Learning 
 Reinforcement Learning is a type of machine learning in which model is trained in an environment and it learns how to interact with the environment and learn from its mistakes. 
@@ -50,17 +50,15 @@ It uses a completely different architecture to do tasks.
 
 The architecture is given 👇:
 
-       Token embeddings
-               |
-      Position embeddings
-               |
-         Head Attention
-               |
-          MLP layers
-               |
-          normalization
-               |
-            softmax
+Token embeddings + Position embeddings
+                 |
+           Head Attention
+                 |
+            MLP layers
+                 |
+            normalization
+                 |
+              softmax
 
 To explore this architecture in detail, visit page: https://arxiv.org/pdf/1706.03762
 
