@@ -92,7 +92,7 @@ This is architecture of the repository:
 
 ```text
 Code/
-|––– README.md
+|——— README.md
 |——— requirements.txt
 |——— Statistical ML/
 |     |——— student_success_predictor.py
