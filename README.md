@@ -83,7 +83,7 @@ This will clone this repository in your desktop.
 Install the requirements in the virtual environment from the requirements. txt:
 
 ```bash
-pip install requirements.txt
+pip install -r requirements.txt
 ```
 
 
