@@ -71,7 +71,7 @@ This repository will provide you hands on projects with full Description which w
 Install git in your desktop and then run these commands in your terminal:
 
 ```bash
-git clone [https://github.com/VA-crtl-dev/Code.git](https://github.com/VA-crtl-dev/Code.git)
+git clone [https://github.com/VA-crtl-dev/ML-learning.git](https://github.com/VA-crtl-dev/ML-learning.git)
 cd ml-learning-hub
 python -m venv .venv
 source .venv/bin/activate
