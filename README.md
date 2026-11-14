@@ -1,4 +1,4 @@
-# Machine Learning
+#Machine Learning
 Machine learning is a branch of AI that is used  to make ai models that learn from data. 
 
 ## Types of models we can make by machine learning:
@@ -62,3 +62,39 @@ The architecture is given 👇:
             softmax
 
 To explore this architecture in detail, visit page: https://arxiv.org/pdf/1706.03762
+
+# Repository details
+This repository will provide you hands on projects with full Description which will help you learn Machine Learning in an more interesting way. 
+
+## Here's how to get started
+Install git in your desktop and then run these commands in your terminal:
+•git clone [https://github.com/VA-crtl-dev/Code) 
+
+This will clone this repository in your desktop.
+
+## Pre-Requirements
+Install the requirements from the requirements. txt. 
+
+## Architecture details of the repository
+This is architecture of the repository: 
+
+Code/
+|––– README.md
+|——— requirements.txt
+|——— Statistical ML/
+|     |——— student_success_predictor.py
+|     |——— CV.py
+|——— Deep Learning/
+|     |——— Basics_of_tensor_operations.py
+|     |——— FFN.py
+|     |——— RNN.py
+|     |——— CNN.py
+|     |——— LLMs/
+|          |——— Tokenization.md
+|          |——— Architecture_LLM.md
+|          |——— LLM project/
+|               |——— Tokenizer.py
+|               |——— Data_preparation.py
+|               |——— LLM.py
+|               |——— Generation_loop.md
+|               |——— Generation_loop.py
