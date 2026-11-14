@@ -49,7 +49,7 @@ It is a widely used to process text data and to make GPT models like gemini, gpt
 It uses a completely different architecture to do tasks. 
 
 The architecture is given 👇:
-
+‘‘‘text
 Token embeddings + Position embeddings
                  |
            Head Attention
@@ -59,6 +59,7 @@ Token embeddings + Position embeddings
             normalization
                  |
               softmax
+‘‘‘
 
 To explore this architecture in detail, visit page: https://arxiv.org/pdf/1706.03762
 
