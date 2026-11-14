@@ -94,7 +94,7 @@ This is architecture of the repository:
 Code/
 |——— README.md
 |——— requirements.txt
-|——— Statistical ML/
+|——— Scikit-Learn/
 |     |——— student_success_predictor.py
 |     |——— CV.py
 |——— Deep Learning/
