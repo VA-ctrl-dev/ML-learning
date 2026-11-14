@@ -90,6 +90,7 @@ pip install requirements.txt
 ## Architecture details of the repository
 This is architecture of the repository: 
 
+```text
 Code/
 |––– README.md
 |——— requirements.txt
@@ -110,3 +111,4 @@ Code/
 |               |——— LLM.py
 |               |——— Generation_loop.md
 |               |——— Generation_loop.py
+```
