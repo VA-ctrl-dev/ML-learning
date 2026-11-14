@@ -1,4 +1,5 @@
-#Machine Learning
+# Machine Learning
+
 Machine learning is a branch of AI that is used  to make ai models that learn from data. 
 
 ## Types of models we can make by machine learning:
@@ -69,12 +70,22 @@ This repository will provide you hands on projects with full Description which w
 ## Here's how to get started
 Install git in your desktop and then run these commands in your terminal:
 
-•git clone [https://github.com/VA-crtl-dev/Code) 
+```bash
+git clone [https://github.com/username/ml-learning-hub.git](https://github.com/username/ml-learning-hub.git)
+cd ml-learning-hub
+python -m venv .venv
+source .venv/bin/activate
+```
 
 This will clone this repository in your desktop.
 
 ## Pre-Requirements
-Install the requirements from the requirements. txt. 
+Install the requirements in the virtual environment from the requirements. txt:
+
+```bash
+pip install requirements.txt
+```
+
 
 ## Architecture details of the repository
 This is architecture of the repository: 
