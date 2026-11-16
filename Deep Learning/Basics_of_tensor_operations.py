@@ -18,8 +18,10 @@ tensor_2_on_gpu = tensor_2.to(device)
 
 # Let's explore some common operations on tensors
 
+tensor_3 = torch.Tensor([[2., 3.], [2., 3.], [2., 3.]], dtype=torch.float32) 
+
 # Tensor Multiplication
-Multiplication_tensor_1_2 = torch.matmul(tensor_1, tensor_2) 
+Multiplication_tensor_2_3 = torch.matmul(tensor_2, tensor_3) 
 
 # Tensor concatenation
 Concat_tensor_1_2 = torch.cat((tensor_1, tensor_2), dtype=torch.float32) 
