@@ -7,9 +7,9 @@ In python, there are two most common libraries used for initialising and doing o
 """
 import torch
 
-tensor_1 = torch.Tensor([1., 2., 3.], dtype=torch.float32) # Initialising a 1d tensor (vector) 
+tensor_1 = torch.tensor([1., 2., 3.], dtype=torch.float32) # Initialising a 1d tensor (vector) 
 
-tensor_2 = torch.Tensor([[1., 2., 3.], [4., 5.,  6.]], dtype=torch.float32) # Initialising a multi-dimensional tensor (matrix, if dimension is 2d) 
+tensor_2 = torch.tensor([[1., 2., 3.], [4., 5.,  6.]], dtype=torch.float32) # Initialising a multi-dimensional tensor (matrix, if dimension is 2d) 
 
 # For transferring the tensor to the GPU
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu") # Or can just write "cuda" in strings inside .device() 
@@ -18,10 +18,20 @@ tensor_2_on_gpu = tensor_2.to(device)
 
 # Let's explore some common operations on tensors
 
-tensor_3 = torch.Tensor([[2., 3.], [2., 3.], [2., 3.]], dtype=torch.float32) 
+# Shape and size of the tensor
+tensor_2_shape = tensor_2.shape
+# tensor_2_shape = (2, 3) 
+
+tensor_3 = torch.tensor([[2., 3.], [2., 3.], [2., 3.]], dtype=torch.float32) 
+tensor_4 = torch.tensor([[3., 2.], [32., 45.]], dtype=torch.float32) 
 
 # Tensor Multiplication
 Multiplication_tensor_2_3 = torch.matmul(tensor_2, tensor_3) 
 
 # Tensor concatenation
-Concat_tensor_1_2 = torch.cat((tensor_1, tensor_2), dtype=torch.float32) 
+Concat_tensor_1_3 = torch.cat((tensor_2, tensor_4), dim=-1) 
+"""
+Concat_tensor_1_2:
+[[1., 2., 3., 3., 2.], 
+ [4., 5., 6., 32., 45.]]
+"""
