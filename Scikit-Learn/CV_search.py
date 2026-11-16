@@ -18,6 +18,7 @@ parameters = {
     "model__max_depth":[None,5,10,20],
 }
 
+# Randomized Search CV searches for best model parameters through multiple fits on the splits from dataset by the StratifiedKFold. 
 search = RandomizedSearchCV(
     pipe,
     parameters,
