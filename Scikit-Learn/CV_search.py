@@ -8,6 +8,7 @@ from scipy.stats import randint
 X, y = load_breast_cancer(return_X_y=True)
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
 
+# 'Pipeline' is a tool in scikit-learn which allow us to create a structured pipeline of model packed around algorithm tools like Standard Scaler, PCA, etc. 
 pipe = Pipeline([
     ('scale', StandardScaler()),
     ('model', RandomForestClassifier(random_state=42))
