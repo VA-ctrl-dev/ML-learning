@@ -19,12 +19,13 @@ print("Descriptive statistics of the data")
 print(df.describe())
 print("")
 print("No. of null points in each column")
-print(df.isnull().sum())
+print(df.isnull().sum()) #It help us to know if there is any null point in our data so that we can fill those null points before the model give us ValueError duringttraining. 
 print("")
 print("Name of the columns in the data")
-print(df.columns)
+print(df.columns) 
 print("")
 
+# In columns where data is marked in a binary way like "Pass or Fail", we use label encoder which give the values 1/0 to our the string classified column data.
 le = LabelEncoder()
 df['Internet'] = le.fit_transform(df['Internet'])
 df['Pass/Fail'] = le.fit_transform(df['Pass/Fail'])
