@@ -72,7 +72,7 @@ Install git in your desktop and then run these commands in your terminal:
 
 ```bash
 git clone [https://github.com/VA-crtl-dev/ML-learning.git](https://github.com/VA-crtl-dev/ML-learning.git)
-cd ml-learning-hub
+cd ML-learning
 python -m venv .venv
 source .venv/bin/activate
 ```
