@@ -29,9 +29,19 @@ tensor_4 = torch.tensor([[3., 2.], [32., 45.]], dtype=torch.float32)
 Multiplication_tensor_2_3 = torch.matmul(tensor_2, tensor_3) 
 
 # Tensor concatenation
-Concat_tensor_1_3 = torch.cat((tensor_2, tensor_4), dim=-1) 
+Concatenated_tensor_1_3 = torch.cat((tensor_2, tensor_4), dim=-1) 
 """
 Concat_tensor_1_2:
-[[1., 2., 3., 3., 2.], 
- [4., 5., 6., 32., 45.]]
+Tensor([[1., 2., 3., 3., 2.], 
+        [4., 5., 6., 32., 45.]]) 
+"""
+
+# Tensor stacking
+stacked_tensor_2_2 = torch.stack((tensor_2, tensor_2), dim=1) 
+"""
+stacked_tensor_2_2:
+Tensor([[[1., 2., 3.], 
+         [4., 5., 6.]], 
+         [[1., 2., 3.], 
+         [4., 5., 6.]]]) 
 """
