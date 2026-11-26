@@ -12,7 +12,7 @@ tensor_1 = torch.tensor([1., 2., 3.], dtype=torch.float32) # Initialising a 1d t
 tensor_2 = torch.tensor([[1., 2., 3.], [4., 5.,  6.]], dtype=torch.float32) # Initialising a multi-dimensional tensor (matrix, if dimension is 2d) 
 
 # For transferring the tensor to the GPU
-device = torch.device("cuda" if torch.cuda.is_available() else "cpu") # Or can just write "cuda" in strings inside .device() 
+device = torch.device("cuda" if torch.cuda.is_available() else "cpu") # Or can just write "cuda" in strings inside .device() if you are sure you have a cuda GPU
 
 tensor_2_on_gpu = tensor_2.to(device) 
 
