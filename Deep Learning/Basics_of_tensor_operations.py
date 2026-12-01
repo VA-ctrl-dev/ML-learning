@@ -61,4 +61,10 @@ Tensor_5_reshaped_with-1 = Tensor_5.reshape(2, -1) # Resulted tensor shape: (2, 
 """
 2. view(new_dims): It does same thing as that of the reshape() method ,but it requires the tensor to be contiguous in memory so use .contiguous() for making tensor contiguous in memory if it's not. 
 """
-Tensor_5_reshaped_with_view = Tensor_5.view(2,3) # Resulted tensor shape: (2, 3) 
+Tensor_5_reshaped_with_view = Tensor_5.view(2,3) # Resulted tensor shape: (2, 3)
+
+"""
+3. permute(): It changes the position of dimensions of a tensor.
+Here's how to find positions of a tensor's shapes:
+Shape(a, b, c). This means a is at the position 0, b is at 1 and c is at 2.
+"""
