@@ -68,3 +68,8 @@ Tensor_5_reshaped_with_view = Tensor_5.view(2,3) # Resulted tensor shape: (2, 3)
 Here's how to find positions of a tensor's shapes:
 Shape(a, b, c). This means a is at the position 0, b is at 1 and c is at 2.
 """
+Tensor_6 = torch.rand((2, 3, 4), dtype=torch.float32) 
+
+Tensor_6_permuted = Tensor_6.permute(0, 2, 1) # Shape: (2, 4, 3) 
+
+# There are more operations which I like you to explore by yourself. 
