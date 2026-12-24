@@ -22,7 +22,7 @@ device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 torch.manual_seed(42) 
 torch.cuda.manual_seed(42) 
 
-X = torch.rand((18829), dtype=torch.float32, device=device)
+X = torch.rand((18829, 1), dtype=torch.float32, device=device)
 Y = (X * 2.6378) + 63.88
 
 X_train, X_eval, Y_train, Y_eval = train_test_split(X, Y, test_size=0.2,random_state=42) 
@@ -43,7 +43,7 @@ class FeedForward(nn.Module):
     def forward(self, x:torch.Tensor) -> torch.Tensor:
         return self.net(x)
 
-model = FeedForward(input_dim=1, hidden_dim=10, output_dim=1)
+model = FeedForward(input_dim=1, hidden_dim=10, output_dim=1).to(device)
 
 # Training: Defining loss type, optimizer, training and eval loop.
 

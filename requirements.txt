@@ -8,3 +8,5 @@ ipykernel>=6.29
 torch>=2.2
 torchvision>=0.17
 tqdm>=4.66
+scipy>=1.11
+openpyxl>=3.1

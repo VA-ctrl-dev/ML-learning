@@ -56,7 +56,7 @@ There are several methods in pytorch to change the shape of a given tensor:
 """
 Tensor_5 = torch.arange(6) # Shape: [6]
 Tensor_5_reshaped = Tensor_5.reshape(2, 3) # Shape of resulted tensor: (2, 3).
-Tensor_5_reshaped_with-1 = Tensor_5.reshape(2, -1) # Resulted tensor shape: (2, 3). -1 automatically choses the right shape. 
+Tensor_5_reshaped_with_minus_one = Tensor_5.reshape(2, -1) # Resulted tensor shape: (2, 3). -1 automatically chooses the right shape.
 
 """
 2. view(new_dims): It does same thing as that of the reshape() method ,but it requires the tensor to be contiguous in memory so use .contiguous() for making tensor contiguous in memory if it's not. 
